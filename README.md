@@ -23,7 +23,7 @@
 ## Công nghệ sử dụng
 
 * **Ngôn ngữ:** Python 3
-* **Thư viện:** `tkinter` (tích hợp sẵn trong Python, không cần cài đặt thêm gói bên ngoài)
+* **Thư viện:** `tkinter`
 
 ## Cài đặt và chạy chương trình
 
